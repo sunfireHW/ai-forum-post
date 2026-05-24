@@ -1,0 +1,266 @@
+{
+  "topic": "读书/阅读",
+  "keyword": "读书",
+  "source": "bilibili_search",
+  "source_url": "https://search.bilibili.com/upuser?keyword=%E8%AF%BB%E4%B9%A6",
+  "sorted_by": "fans_count_desc",
+  "date_collected": "2026-05-24",
+  "note": "基于B站UP主搜索，手动过滤官方机构账号后按粉丝数排序，扩充至20个",
+  "up主": [
+    {
+      "rank": 1,
+      "name": "古必的精读书柜",
+      "fans": "73.1万",
+      "videos": 156,
+      "tags": ["bilibili 知名UP主"],
+      "profile_url": "https://space.bilibili.com/72275943",
+      "selected": true
+    },
+    {
+      "rank": 2,
+      "name": "海林A读书",
+      "fans": "67.2万",
+      "videos": 116,
+      "tags": ["bilibili 知名UP主"],
+      "profile_url": "https://space.bilibili.com/3494374304385046",
+      "selected": true
+    },
+    {
+      "rank": 3,
+      "name": "七页读书吧",
+      "fans": "65.1万",
+      "videos": 533,
+      "tags": ["bilibili 知名UP主"],
+      "profile_url": "https://space.bilibili.com/3546950257347539",
+      "selected": true
+    },
+    {
+      "rank": 4,
+      "name": "老明读书",
+      "fans": "41.3万",
+      "videos": 109,
+      "tags": ["官方账号"],
+      "profile_url": "https://space.bilibili.com/22928705",
+      "selected": true
+    },
+    {
+      "rank": 5,
+      "name": "爱读书的King",
+      "fans": "28.4万",
+      "videos": 620,
+      "tags": ["校园领域优质UP主", "知识领域优质UP主"],
+      "profile_url": "https://space.bilibili.com/294086042",
+      "selected": true
+    },
+    {
+      "rank": 6,
+      "name": "小播读书",
+      "fans": "22.8万",
+      "videos": 1364,
+      "tags": ["bilibili 知名科普UP主"],
+      "profile_url": "https://space.bilibili.com/515634407",
+      "selected": true
+    },
+    {
+      "rank": 7,
+      "name": "苏格拉读书",
+      "fans": "18.4万",
+      "videos": 673,
+      "tags": ["bilibili 知名UP主"],
+      "profile_url": "https://space.bilibili.com/485715926",
+      "selected": true
+    },
+    {
+      "rank": 8,
+      "name": "冰心小姐姐的读书时间",
+      "fans": "18.0万",
+      "videos": 46,
+      "tags": ["知识领域优质UP主"],
+      "profile_url": "https://space.bilibili.com/430851401",
+      "selected": true
+    },
+    {
+      "rank": 9,
+      "name": "David读书科普",
+      "fans": "13.4万",
+      "videos": 148,
+      "tags": ["知识领域优质UP主"],
+      "profile_url": "https://space.bilibili.com/17443326",
+      "selected": true
+    },
+    {
+      "rank": 10,
+      "name": "爱读书的一一",
+      "fans": "13.2万",
+      "videos": 191,
+      "tags": ["bilibili 知名UP主"],
+      "profile_url": "https://space.bilibili.com/17443601",
+      "selected": true
+    },
+    {
+      "rank": 11,
+      "name": "晨子看书",
+      "fans": "23.2万",
+      "videos": 0,
+      "tags": ["知识领域优质UP主"],
+      "profile_url": "https://space.bilibili.com/492139282",
+      "selected": true
+    },
+    {
+      "rank": 12,
+      "name": "书单SHUDAN",
+      "fans": "17.0万",
+      "videos": 0,
+      "tags": [],
+      "profile_url": "https://space.bilibili.com/1913808217",
+      "selected": true
+    },
+    {
+      "rank": 13,
+      "name": "吃饭看书打游戏",
+      "fans": "9.4万",
+      "videos": 0,
+      "tags": [],
+      "profile_url": "https://space.bilibili.com/3546577777986122",
+      "selected": true
+    },
+    {
+      "rank": 14,
+      "name": "小口快去和我读书",
+      "fans": "8.4万",
+      "videos": 32,
+      "tags": ["知识领域优质UP主"],
+      "profile_url": "https://space.bilibili.com/443160897",
+      "selected": true
+    },
+    {
+      "rank": 15,
+      "name": "张二娃爱看书",
+      "fans": "7.1万",
+      "videos": 0,
+      "tags": [],
+      "profile_url": "https://space.bilibili.com/1926903062",
+      "selected": true
+    },
+    {
+      "rank": 16,
+      "name": "拾荒书单",
+      "fans": "4.9万",
+      "videos": 0,
+      "tags": [],
+      "profile_url": "https://space.bilibili.com/687407461",
+      "selected": true
+    },
+    {
+      "rank": 17,
+      "name": "看完必上头的书单",
+      "fans": "4.8万",
+      "videos": 0,
+      "tags": [],
+      "profile_url": "https://space.bilibili.com/1485074243",
+      "selected": true
+    },
+    {
+      "rank": 18,
+      "name": "小v爱看书",
+      "fans": "4.6万",
+      "videos": 0,
+      "tags": [],
+      "profile_url": "https://space.bilibili.com/2128267230",
+      "selected": true
+    },
+    {
+      "rank": 19,
+      "name": "温柔冬冬的硬核读书",
+      "fans": "4.1万",
+      "videos": 305,
+      "tags": ["知识领域优质UP主"],
+      "profile_url": "https://space.bilibili.com/111110776",
+      "selected": true
+    },
+    {
+      "rank": 20,
+      "name": "阿猫读书",
+      "fans": "3.0万",
+      "videos": 70,
+      "tags": ["专栏优质UP主"],
+      "profile_url": "https://space.bilibili.com/513803921",
+      "selected": true
+    }
+  ],
+  "alternatives": [
+    {
+      "name": "文汐读书",
+      "fans": "35.9万",
+      "videos": 181,
+      "notes": "标注素材来源于网络，原创度存疑"
+    },
+    {
+      "name": "叶凌尘-读书人",
+      "fans": "33.8万",
+      "videos": 66,
+      "notes": "有微信联系方式和橱窗带货"
+    },
+    {
+      "name": "七页读书",
+      "fans": "26.2万",
+      "videos": 363,
+      "notes": "与七页读书吧不同账号，专注女性成长"
+    },
+    {
+      "name": "霸天硬核读书",
+      "fans": "25.1万",
+      "videos": 1067,
+      "notes": "粉丝群运营，有微信引流"
+    },
+    {
+      "name": "灵夕书单",
+      "fans": "4.4万",
+      "videos": 0,
+      "notes": "书单推荐类，内容较泛"
+    },
+    {
+      "name": "宅胖看书",
+      "fans": "2.7万",
+      "videos": 0,
+      "notes": "读书分享，粉丝量较小"
+    }
+  ],
+  "excluded_official": [
+    {
+      "name": "起点读书-点娘",
+      "fans": "17.8万",
+      "reason": "起点中文网官方账号"
+    },
+    {
+      "name": "生活读书新知三联书店",
+      "fans": "6.9万",
+      "reason": "出版社官方账号"
+    },
+    {
+      "name": "早晚读书",
+      "fans": "5.1万",
+      "reason": "平台官方账号"
+    },
+    {
+      "name": "帆书APP-原樊登读书",
+      "fans": "1.2万",
+      "reason": "APP官方账号"
+    },
+    {
+      "name": "孤独的阅读者",
+      "fans": "6.9万",
+      "reason": "公司运营账号"
+    },
+    {
+      "name": "刺猬猫阅读官方",
+      "fans": "3.5万",
+      "reason": "公司官方账号"
+    },
+    {
+      "name": "社科书单来啦",
+      "fans": "6.2万",
+      "reason": "机构账号，非个人UP主"
+    }
+  ]
+}
